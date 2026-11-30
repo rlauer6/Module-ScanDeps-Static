@@ -1,1 +1,1 @@
-release-notes/release-notes-1.9.5.md
+release-notes/release-notes-1.9.6.md
